@@ -270,6 +270,21 @@
       ],
       "title": "Complemento à Issue #24: A Year in .NET Security (2024–2025)",
       "updated": "2026-11-08"
+    },
+    {
+      "ai_provider": "Unknown",
+      "created": "2026-12-31",
+      "domain": "uncategorized",
+      "id": "gh-issue-28",
+      "path": "vault/10-sources/github/gh-issue-28-um-multiplexador-de-terminal-tradicional.md",
+      "source_issue": 28,
+      "source_url": "https://github.com/DevComputaria/knowledge-vault/issues/28",
+      "status": "captured",
+      "tags": [
+        "domain/uncategorized",
+        "source/ai"
+      ],
+      "title": "Um multiplexador de terminal tradicional"
     }
   ]
 }

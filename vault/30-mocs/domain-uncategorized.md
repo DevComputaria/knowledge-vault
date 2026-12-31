@@ -14,6 +14,7 @@ generated: true
 
 ## Pesquisas
 
+- [[../10-sources/github/gh-issue-28-um-multiplexador-de-terminal-tradicional.md|Um multiplexador de terminal tradicional]] — 2026-12-31 · Issue #28
 - [[../10-sources/github/gh-issue-19-turbocharged-writing-high-performance-c-and-net-code.md|Turbocharged: Writing High-Performance C# and .NET Code]] — 2026-11-08 · Issue #19
 - [[../10-sources/github/comments/gh-comment-6716097374.md|Complemento à Issue #19: Turbocharged: Writing High-Performance C# and .NET Code]] — 2026-11-08 · Comentário #6716097374 · Issue #19
 - [[../10-sources/github/comments/gh-comment-6716104387.md|Complemento à Issue #19: Turbocharged: Writing High-Performance C# and .NET Code]] — 2026-11-08 · Comentário #6716104387 · Issue #19
