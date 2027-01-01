@@ -285,6 +285,27 @@
         "source/ai"
       ],
       "title": "Um multiplexador de terminal tradicional"
+    },
+    {
+      "ai_provider": "Grok",
+      "created": "2027-01-01",
+      "domain": "observability",
+      "id": "gh-issue-30",
+      "path": "vault/10-sources/github/gh-issue-30-logs-do-kestrel-em-pod-eks-similares-ao-access-log-do-iis.md",
+      "source_issue": 30,
+      "source_url": "https://github.com/DevComputaria/knowledge-vault/issues/30",
+      "status": "captured",
+      "tags": [
+        "cloud/alb",
+        "cloud/eks",
+        "domain/observability",
+        "dotnet/httplogging",
+        "dotnet/kestrel",
+        "iis",
+        "observability/logging",
+        "source/ai"
+      ],
+      "title": "Logs do Kestrel em pod EKS similares ao access log do IIS"
     }
   ]
 }
